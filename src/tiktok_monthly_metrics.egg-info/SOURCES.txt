@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/__init__.py
+src/collect_tiktok_snapshots.py
+src/create_monthly_report.py
+src/tiktok_monthly_metrics.egg-info/PKG-INFO
+src/tiktok_monthly_metrics.egg-info/SOURCES.txt
+src/tiktok_monthly_metrics.egg-info/dependency_links.txt
+src/tiktok_monthly_metrics.egg-info/requires.txt
+src/tiktok_monthly_metrics.egg-info/top_level.txt
